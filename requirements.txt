@@ -1,0 +1,5 @@
+authzed>=1.24.0
+grpcio>=1.60.0
+mcp[cli]>=1.26.0
+protobuf>=4.25.0
+python-dotenv>=1.0.0

@@ -1,0 +1,20 @@
+definition user {}
+
+definition team {
+    relation member: user
+}
+
+definition document {
+    relation owner: user
+    relation editor: user | team#member
+    relation viewer: user | team#member
+
+    permission read = owner + editor + viewer
+    permission write = owner + editor
+}
+
+definition refund {
+    relation approver: user
+
+    permission approve = approver
+}
